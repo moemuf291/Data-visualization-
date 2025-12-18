@@ -7,10 +7,6 @@ Desktop data visualizer built with **PySide6 + pandas**.
 - Create charts (Bar / Line / Scatter)
 - Works on **WSL/Linux** using a **Matplotlib fallback** when QtWebEngine isn’t available
 
-## Project location
-
-`C:\Users\moemu\CascadeProjects\data_viz_desktop_pyinstaller`
-
 ## Requirements
 
 - Python 3.10+ recommended
@@ -114,3 +110,4 @@ PyInstaller builds for the OS you run it on.
 ## License
 
 Add a license file before publishing if you want explicit usage permissions.
+
