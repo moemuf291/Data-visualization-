@@ -107,7 +107,6 @@ PyInstaller builds for the OS you run it on.
 - Run builds on **Windows** to produce a Windows `.exe`.
 - Building inside WSL produces a Linux binary.
 
-## License
 
-Add a license file before publishing if you want explicit usage permissions.
+
 
