@@ -5,7 +5,7 @@ Desktop data visualizer built with **PySide6 + pandas**.
 - Upload **CSV / Excel / JSON**
 - Preview data in a sortable table
 - Create charts (Bar / Line / Scatter)
-- Works on **WSL/Linux** using a **Matplotlib fallback** when QtWebEngine isn’t available
+- Works on **WSL/Linux** using a **Matplotlib fallback** 
 
 ## Requirements
 
@@ -106,6 +106,7 @@ PyInstaller builds for the OS you run it on.
 
 - Run builds on **Windows** to produce a Windows `.exe`.
 - Building inside WSL produces a Linux binary.
+
 
 
 
