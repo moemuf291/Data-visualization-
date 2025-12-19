@@ -16,7 +16,7 @@ Desktop data visualizer built with **PySide6 + pandas**.
 
 ### Windows (PowerShell)
 
-From `C:\Users\moemu\CascadeProjects\data_viz_desktop_pyinstaller`:
+
 
 ```powershell
 py -m venv .venv
@@ -33,7 +33,7 @@ python main.py
 
 ### WSL / Linux
 
-From `/mnt/c/Users/moemu/CascadeProjects/data_viz_desktop_pyinstaller`:
+
 
 ```bash
 python3 -m venv .venv
@@ -106,6 +106,7 @@ PyInstaller builds for the OS you run it on.
 
 - Run builds on **Windows** to produce a Windows `.exe`.
 - Building inside WSL produces a Linux binary.
+
 
 
 
