@@ -1,4 +1,4 @@
-# Data Visualizer (PySide6)
+# Data Visualizer (PySide6) 
 
 Desktop data visualizer built with **PySide6 + pandas**.
 
